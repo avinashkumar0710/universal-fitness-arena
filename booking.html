@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Slot &amp; Tournaments | Universal Fitness &amp; Sport Arena, Raipur</title>
+  <meta name="description" content="Pick exact 24-hour turf slots, split match cost per player, pay advance via Google Pay/UPI, share squad invites, or register tournaments at Universal Fitness and Sport Arena, Hirapur, Raipur." />
+  <meta name="theme-color" content="#090d10" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Shared Multi-Page Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Universal Fitness and Sport Arena Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#brandGrad)" fill-opacity="0.16" stroke="url(#brandGrad)" stroke-width="2"/>
+            <path d="M9 27L20 11L31 27" stroke="#22C55E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 23H26" stroke="#86EFAC" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="20" cy="11" r="2.2" fill="#4ADE80"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#4ADE80"/>
+                <stop offset="1" stop-color="#10B981"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">UNIVERSAL</span>
+          <span class="brand-subtitle">FITNESS &amp; SPORT ARENA</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="sports.html">Sports &amp; Turf</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html" class="is-active" aria-current="page">Book a Slot</a>
+        <a href="contact.html">Location &amp; Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+916269673000" class="btn btn-ghost btn-sm header-call" aria-label="Call 062696 73000">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>062696 73000</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="sports.html" class="mobile-link">Sports &amp; Turf</a>
+        <a href="amenities.html" class="mobile-link">Amenities &amp; Policies</a>
+        <a href="gallery.html" class="mobile-link">Gallery &amp; Reels</a>
+        <a href="booking.html" class="mobile-link is-active" aria-current="page">Book a Slot</a>
+        <a href="contact.html" class="mobile-link">Location &amp; Contact</a>
+      </nav>
+      <div class="mobile-menu-cta">
+        <a href="tel:+916269673000" class="btn btn-outline btn-full">Call 062696 73000</a>
+        <a href="booking.html" class="btn btn-primary btn-full">Book a Slot</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="turf-grid-overlay" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span class="current">Book a Slot</span>
+        </nav>
+        <h1 class="page-hero-title">Book a Slot &amp; <span class="text-gradient">Plan Your Match</span></h1>
+        <p class="page-hero-desc">
+          Pick exact 24-hour turf slots, split the match cost per player, invite your squad on WhatsApp, or register a tournament or corporate league.
+        </p>
+        <div class="ist-live-bar" data-ist-live></div>
+      </div>
+    </section>
+
+    <!-- Booking Modes + Interactive Form -->
+    <section class="section" id="booking">
+      <div class="container">
+        <!-- Mode Switcher: Standard vs Tournament -->
+        <div class="booking-mode-tabs" role="tablist" aria-label="Choose booking mode">
+          <button type="button" class="booking-mode-tab is-active" role="tab" aria-selected="true" data-booking-mode="standard">
+            Standard Slot Booking
+          </button>
+          <button type="button" class="booking-mode-tab" role="tab" aria-selected="false" data-booking-mode="tournament">
+            Tournament / Corporate Event
+          </button>
+        </div>
+
+        <!-- PANEL 1: Standard 24-Hour Slot Booking -->
+        <div class="booking-panel" id="panel-standard" data-booking-panel="standard">
+          <div class="booking-wrapper reveal">
+            <div class="booking-info">
+              <span class="eyebrow">24-HOUR SLOT INQUIRY</span>
+              <h2 class="section-title">Tap Exact Hours &amp; Book via WhatsApp</h2>
+              <p class="section-desc">
+                Choose one or multiple 1-hour slots across all 24 hours, preview your message, send it to our desk at <a href="tel:+916269673000" class="inline-link">062696 73000</a>, or forward a match invite straight to your squad!
+              </p>
+
+              <div class="notice-box">
+                <svg class="icon notice-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                <div>
+                  <strong>Timings &amp; Membership Note:</strong>
+                  <p>
+                    The arena is listed open 24 hours Monday–Sunday. Certain gym/fitness programs and coaching batches follow scheduled or membership hours — confirm your slot in advance.
+                  </p>
+                </div>
+              </div>
+
+              <div class="direct-channels">
+                <a href="tel:+916269673000" class="channel-card">
+                  <span class="channel-label">Call Arena Desk</span>
+                  <strong>062696 73000</strong>
+                </a>
+                <a href="https://wa.me/916269673000" target="_blank" rel="noopener noreferrer" class="channel-card">
+                  <span class="channel-label">WhatsApp Direct</span>
+                  <strong>+91 62696 73000</strong>
+                </a>
+                <a href="https://www.instagram.com/universal_fitness_hirapur/" target="_blank" rel="noopener noreferrer" class="channel-card">
+                  <span class="channel-label">Instagram Updates</span>
+                  <strong>@universal_fitness_hirapur</strong>
+                </a>
+                <a href="contact.html" class="channel-card">
+                  <span class="channel-label">Venue Location</span>
+                  <strong>Hirapur, Raipur Map &rarr;</strong>
+                </a>
+              </div>
+            </div>
+
+            <form class="booking-form" id="booking-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field form-field--full">
+                  <label for="booking-sport">Select Sport / Service</label>
+                  <select id="booking-sport" name="sport">
+                    <option value="Cricket / Turf Play">Cricket / Turf Play</option>
+                    <option value="Football / Soccer">Football / Soccer</option>
+                    <option value="Gym / Fitness Membership">Gym / Fitness Membership</option>
+                    <option value="Badminton / Pickleball">Badminton / Pickleball</option>
+                    <option value="Volleyball">Volleyball</option>
+                    <option value="Sports Coaching">Sports Coaching</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="booking-date">Preferred Date</label>
+                  <input type="date" id="booking-date" name="date" />
+                </div>
+
+                <div class="form-field">
+                  <label for="booking-players">Players / Group Size</label>
+                  <input type="text" id="booking-players" name="players" placeholder="e.g. 12 players (6v6)" value="12 players" />
+                </div>
+
+                <!-- Interactive 24-Hour Slot Picker -->
+                <div class="form-field form-field--full">
+                  <label>Select 1-Hour Time Slots (24/7 — Tap Multiple for Multi-Hour)</label>
+                  <div class="slot-picker" id="slot-picker">
+                    <div class="slot-period-tabs" role="tablist" aria-label="Time of day">
+                      <button type="button" class="slot-period-btn" data-period="morning">Early Morning (5–9 AM)</button>
+                      <button type="button" class="slot-period-btn" data-period="day">Daytime (9 AM–5 PM)</button>
+                      <button type="button" class="slot-period-btn is-active" data-period="evening">Evening Prime (5–10 PM)</button>
+                      <button type="button" class="slot-period-btn" data-period="night">Late Night (10 PM–5 AM)</button>
+                    </div>
+                    <div class="slot-grid" id="slot-grid" aria-label="Hourly time slots"></div>
+                    <div class="slot-summary">
+                      <span id="slot-summary-text">Selected: 7:00 PM – 8:00 PM (1 hr)</span>
+                      <button type="button" class="slot-clear-btn" id="slot-clear-btn">Clear slots</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="booking-name">Your Name</label>
+                  <input type="text" id="booking-name" name="name" placeholder="Enter your name" autocomplete="name" />
+                </div>
+              </div>
+
+              <div class="message-preview">
+                <div class="message-preview-head">
+                  <span>WhatsApp Message Preview</span>
+                  <button type="button" class="copy-mini-btn" id="copy-inquiry-btn">Copy Text</button>
+                </div>
+                <p id="inquiry-preview-text"></p>
+              </div>
+
+              <div class="form-actions-grid">
+                <button type="submit" class="btn btn-primary btn-lg btn-full">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  Book on WhatsApp
+                </button>
+                <button type="button" class="btn btn-outline btn-lg btn-full" id="share-squad-btn">
+                  Share Match Invite &nearr;
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- PANEL 2: Tournament / Corporate Event Registration -->
+        <div class="booking-panel" id="panel-tournament" data-booking-panel="tournament" hidden>
+          <div class="booking-wrapper">
+            <div class="booking-info">
+              <span class="eyebrow">LEAGUES &amp; GROUP EVENTS</span>
+              <h2 class="section-title">Tournament &amp; Corporate Match Registration</h2>
+              <p class="section-desc">
+                Hosting a box cricket cup, college knockout, corporate sports evening, or multi-hour turf league in Raipur? Send your structured event details directly to our management desk on WhatsApp.
+              </p>
+              <div class="notice-box">
+                <svg class="icon notice-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <div>
+                  <strong>Group &amp; Multi-Hour Blocks:</strong>
+                  <p>
+                    Spacious turf grounds, free multi-option parking for all teams, restrooms, free Wi-Fi, and 24-hour floodlit availability.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <form class="booking-form" id="tournament-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field form-field--full">
+                  <label for="tourn-name">Tournament / Event Name</label>
+                  <input type="text" id="tourn-name" placeholder="e.g. Raipur Night Box Cricket Cup" />
+                </div>
+
+                <div class="form-field">
+                  <label for="tourn-sport">Event Sport / Format</label>
+                  <select id="tourn-sport">
+                    <option value="Box Cricket Tournament">Box Cricket Tournament</option>
+                    <option value="5-a-Side Football Cup">5-a-Side Football Cup</option>
+                    <option value="Corporate / College Sports Day">Corporate / College Sports Day</option>
+                    <option value="Badminton / Pickleball League">Badminton / Pickleball League</option>
+                    <option value="Volleyball Tournament">Volleyball Tournament</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="tourn-teams">Number of Teams</label>
+                  <input type="number" id="tourn-teams" min="2" max="64" value="8" />
+                </div>
+
+                <div class="form-field">
+                  <label for="tourn-date">Preferred Date</label>
+                  <input type="date" id="tourn-date" />
+                </div>
+
+                <div class="form-field">
+                  <label for="tourn-duration">Estimated Duration</label>
+                  <select id="tourn-duration">
+                    <option value="3–4 Hours (Evening / Night)">3–4 Hours (Evening / Night)</option>
+                    <option value="Half Day (5–6 Hours)">Half Day (5–6 Hours)</option>
+                    <option value="Full Day / Overnight">Full Day / Overnight</option>
+                    <option value="Multi-Day Weekend League">Multi-Day Weekend League</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="tourn-captain">Organizer / Captain Name</label>
+                  <input type="text" id="tourn-captain" placeholder="Your full name" />
+                </div>
+
+                <div class="form-field">
+                  <label for="tourn-phone">Organizer Phone</label>
+                  <input type="tel" id="tourn-phone" placeholder="10-digit mobile number" />
+                </div>
+              </div>
+
+              <div class="message-preview">
+                <div class="message-preview-head">
+                  <span>Tournament Inquiry Preview</span>
+                  <button type="button" class="copy-mini-btn" id="copy-tourn-btn">Copy Text</button>
+                </div>
+                <p id="tourn-preview-text"></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                Send Tournament Registration on WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- TOOLS ROW: Per-Player Split Calculator + Google Pay / UPI Quick Pay -->
+        <div class="tools-grid">
+          <!-- Function #2: Per-Player Cost Split Calculator -->
+          <div class="tool-card reveal">
+            <span class="eyebrow">SQUAD SPLIT TOOL</span>
+            <h3>Per-Player Cost Calculator</h3>
+            <p class="tool-card-desc">
+              Estimate your group's split per player in seconds. Edit the hourly rate after confirming final pricing on WhatsApp.
+            </p>
+
+            <div class="preset-row" aria-label="Quick hourly rate presets">
+              <button type="button" class="preset-btn" data-rate="600">Day Turf (~₹600/hr)</button>
+              <button type="button" class="preset-btn is-active" data-rate="800">Night Floodlight (~₹800/hr)</button>
+              <button type="button" class="preset-btn" data-rate="1000">Prime Weekend (~₹1000/hr)</button>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="calc-rate">Hourly Rate (₹)</label>
+                <input type="number" id="calc-rate" min="100" step="50" value="800" />
+              </div>
+              <div class="form-field">
+                <label for="calc-hours">Hours</label>
+                <input type="number" id="calc-hours" min="1" max="12" value="1" />
+              </div>
+              <div class="form-field form-field--full">
+                <label for="calc-players">Total Players Splitting Cost</label>
+                <input type="number" id="calc-players" min="2" max="40" value="12" />
+              </div>
+            </div>
+
+            <div class="split-results">
+              <div class="split-metric">
+                <span>Total Estimate</span>
+                <strong id="calc-total">₹800</strong>
+              </div>
+              <div class="split-metric">
+                <span>Per Player Share</span>
+                <strong id="calc-per-player">₹67</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Function #4: Google Pay / UPI Advance Pay Block -->
+          <div class="tool-card reveal">
+            <span class="eyebrow">DIGITAL PAYMENTS</span>
+            <h3>Google Pay &amp; UPI Quick Pay</h3>
+            <p class="tool-card-desc">
+              Google Pay is accepted at Universal Fitness &amp; Sport Arena. Confirm your slot &amp; UPI details with the desk on WhatsApp before transferring any advance.
+            </p>
+
+            <div class="upi-box">
+              <div class="upi-qr" aria-label="Stylized UPI QR code graphic">
+                <svg viewBox="0 0 100 100" width="104" height="104" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="100" height="100" fill="#ffffff"/>
+                  <rect x="6" y="6" width="26" height="26" rx="3" fill="none" stroke="#080c0f" stroke-width="5"/>
+                  <rect x="13" y="13" width="12" height="12" fill="#080c0f"/>
+                  <rect x="68" y="6" width="26" height="26" rx="3" fill="none" stroke="#080c0f" stroke-width="5"/>
+                  <rect x="75" y="13" width="12" height="12" fill="#080c0f"/>
+                  <rect x="6" y="68" width="26" height="26" rx="3" fill="none" stroke="#080c0f" stroke-width="5"/>
+                  <rect x="13" y="75" width="12" height="12" fill="#080c0f"/>
+                  <rect x="40" y="10" width="8" height="8" fill="#080c0f"/>
+                  <rect x="52" y="10" width="8" height="8" fill="#15803d"/>
+                  <rect x="40" y="24" width="16" height="8" fill="#080c0f"/>
+                  <rect x="10" y="42" width="10" height="8" fill="#080c0f"/>
+                  <rect x="26" y="42" width="10" height="16" fill="#080c0f"/>
+                  <rect x="42" y="40" width="16" height="16" rx="3" fill="#15803d"/>
+                  <rect x="64" y="42" width="10" height="8" fill="#080c0f"/>
+                  <rect x="80" y="42" width="14" height="10" fill="#080c0f"/>
+                  <rect x="42" y="64" width="10" height="10" fill="#080c0f"/>
+                  <rect x="58" y="64" width="14" height="10" fill="#080c0f"/>
+                  <rect x="78" y="64" width="16" height="16" fill="#080c0f"/>
+                  <rect x="42" y="82" width="18" height="10" fill="#080c0f"/>
+                  <rect x="66" y="84" width="12" height="8" fill="#15803d"/>
+                </svg>
+              </div>
+              <div>
+                <span class="channel-label">Pay via Google Pay / PhonePe / Paytm</span>
+                <div class="upi-id-row">
+                  <code class="upi-id-code" id="upi-id-value">6269673000@okbizaxis</code>
+                  <button type="button" class="copy-mini-btn" id="copy-upi-btn">Copy UPI</button>
+                </div>
+                <div class="form-field">
+                  <label for="upi-amount">Advance Amount (₹)</label>
+                  <input type="number" id="upi-amount" min="50" step="50" value="400" />
+                </div>
+              </div>
+            </div>
+
+            <a href="#" id="upi-pay-link" class="btn btn-primary btn-full">
+              Open in Google Pay / UPI App &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Multi-Page Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-title">UNIVERSAL FITNESS &amp; SPORT ARENA</div>
+        <p>Guru Gobind Singh Marg, Nandanvan Rd, Jarway Alias Hirapur, Raipur, Chhattisgarh 492099</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="sports.html">Sports &amp; Turf</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Book a Slot</a>
+        <a href="contact.html">Location &amp; Contact</a>
+        <a href="tel:+916269673000">062696 73000</a>
+        <a href="https://www.instagram.com/universal_fitness_hirapur/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Universal Fitness &amp; Sport Arena, Hirapur, Raipur.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

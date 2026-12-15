@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery &amp; Reels | Universal Fitness &amp; Sport Arena, Raipur</title>
+  <meta name="description" content="Explore real gym reels, floodlit turf photos, and court views from Universal Fitness and Sport Arena in Hirapur, Raipur." />
+  <meta name="theme-color" content="#090d10" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Shared Multi-Page Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Universal Fitness and Sport Arena Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#brandGrad)" fill-opacity="0.16" stroke="url(#brandGrad)" stroke-width="2"/>
+            <path d="M9 27L20 11L31 27" stroke="#22C55E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 23H26" stroke="#86EFAC" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="20" cy="11" r="2.2" fill="#4ADE80"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#4ADE80"/>
+                <stop offset="1" stop-color="#10B981"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">UNIVERSAL</span>
+          <span class="brand-subtitle">FITNESS &amp; SPORT ARENA</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="sports.html">Sports &amp; Turf</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="gallery.html" class="is-active" aria-current="page">Gallery</a>
+        <a href="booking.html">Book a Slot</a>
+        <a href="contact.html">Location &amp; Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="booking.html" class="btn btn-primary btn-sm">Book Turf</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="sports.html" class="mobile-link">Sports &amp; Turf</a>
+        <a href="amenities.html" class="mobile-link">Amenities &amp; Policies</a>
+        <a href="gallery.html" class="mobile-link is-active" aria-current="page">Gallery &amp; Reels</a>
+        <a href="booking.html" class="mobile-link">Book a Slot</a>
+        <a href="contact.html" class="mobile-link">Location &amp; Contact</a>
+      </nav>
+      <div class="mobile-menu-cta">
+        <a href="tel:+916269673000" class="btn btn-outline btn-full">Call 062696 73000</a>
+        <a href="booking.html" class="btn btn-primary btn-full">Book a Slot</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="turf-grid-overlay" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span class="current">Gallery &amp; Reels</span>
+        </nav>
+        <h1 class="page-hero-title">Arena <span class="text-gradient">Gallery &amp; Reels</span></h1>
+        <p class="page-hero-desc">
+          Watch our real Instagram walkthrough video from @universal_fitness_hirapur and browse arena visuals in full-screen lightbox view.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Media Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">VISUAL SHOWCASE</span>
+            <h2 class="section-title">Inside Universal Fitness &amp; Sport Arena</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter gallery items">
+            <button class="filter-tab gallery-filter-tab is-active" role="tab" aria-selected="true" data-gallery-filter="all">All Media</button>
+            <button class="filter-tab gallery-filter-tab" role="tab" aria-selected="false" data-gallery-filter="video">Reels &amp; Video</button>
+            <button class="filter-tab gallery-filter-tab" role="tab" aria-selected="false" data-gallery-filter="turf">Turf Arena</button>
+            <button class="filter-tab gallery-filter-tab" role="tab" aria-selected="false" data-gallery-filter="gym">Gym &amp; Courts</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Real Instagram Reel (Upright Rotated -90deg) -->
+          <article class="gallery-card gallery-card--wide reveal" data-gallery-category="video">
+            <div class="gallery-media gallery-media--video">
+              <video
+                id="gallery-reel-video"
+                class="gallery-video-rotated"
+                src="assets/reel-C-xiGRAt8eF.mp4"
+                muted
+                loop
+                playsinline
+                autoplay
+                preload="metadata"
+              ></video>
+              <div class="gallery-video-bar">
+                <button type="button" class="gallery-ctrl-btn" id="gallery-video-play">Pause</button>
+                <a
+                  href="https://www.instagram.com/reel/C-xiGRAt8eF/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="gallery-ctrl-btn"
+                >
+                  Open on Instagram &nearr;
+                </a>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <div>
+                <strong>Universal Fitness Tour (Instagram Reel)</strong>
+                <span>@universal_fitness_hirapur &bull; 19.6s Facility Walkthrough</span>
+              </div>
+              <span class="live-badge">Video</span>
+            </div>
+          </article>
+
+          <!-- Photo 1: Floodlit Turf -->
+          <article class="gallery-card reveal" data-gallery-category="turf">
+            <div
+              class="gallery-media lightbox-trigger"
+              data-src="assets/hero-turf.jpg"
+              data-caption="Floodlit 24/7 Artificial Turf Arena — Hirapur, Raipur"
+              role="button"
+              tabindex="0"
+              aria-label="Open Floodlit Turf photo in lightbox"
+            >
+              <img src="assets/hero-turf.jpg" alt="Floodlit green artificial turf sports arena" loading="lazy" />
+            </div>
+            <div class="gallery-caption">
+              <div>
+                <strong>Floodlit 24/7 Turf Arena</strong>
+                <span>Tap image to view full screen</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Photo 2: Box Cricket & Football Turf -->
+          <article class="gallery-card reveal" data-gallery-category="turf">
+            <div
+              class="gallery-media lightbox-trigger"
+              data-src="assets/turf-sports.jpg"
+              data-caption="Box Cricket &amp; 5-a-Side Football Turf Pitch"
+              role="button"
+              tabindex="0"
+              aria-label="Open Box Cricket and Football Turf photo in lightbox"
+            >
+              <img src="assets/turf-sports.jpg" alt="Box cricket and football turf under evening floodlights" loading="lazy" />
+            </div>
+            <div class="gallery-caption">
+              <div>
+                <strong>Box Cricket &amp; Football Turf</strong>
+                <span>Evening &amp; late-night floodlight play</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Photo 3: Gym & Fitness Zone -->
+          <article class="gallery-card reveal" data-gallery-category="gym">
+            <div
+              class="gallery-media lightbox-trigger"
+              data-src="assets/fitness-gym.jpg"
+              data-caption="Spacious Gym &amp; Strength Training Zone"
+              role="button"
+              tabindex="0"
+              aria-label="Open Gym and Fitness photo in lightbox"
+            >
+              <img src="assets/fitness-gym.jpg" alt="Clean modern gym and fitness equipment" loading="lazy" />
+            </div>
+            <div class="gallery-caption">
+              <div>
+                <strong>Gym &amp; Fitness Zone</strong>
+                <span>Clean, well-maintained workout area</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Photo 4: Badminton & Pickleball Courts -->
+          <article class="gallery-card reveal" data-gallery-category="gym">
+            <div
+              class="gallery-media lightbox-trigger"
+              data-src="assets/court-sports.jpg"
+              data-caption="Multi-Sport Badminton &amp; Pickleball Courts"
+              role="button"
+              tabindex="0"
+              aria-label="Open Badminton and Pickleball court photo in lightbox"
+            >
+              <img src="assets/court-sports.jpg" alt="Modern badminton and pickleball court arena" loading="lazy" />
+            </div>
+            <div class="gallery-caption">
+              <div>
+                <strong>Badminton &amp; Pickleball Courts</strong>
+                <span>Glare-free lighting &amp; crisp lines</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Band -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>See More Live Updates on Instagram</h2>
+            <p>Follow @universal_fitness_hirapur for fresh workout reels, tournament highlights, and turf match nights.</p>
+          </div>
+          <div class="cta-band-actions">
+            <a href="https://www.instagram.com/universal_fitness_hirapur/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">Follow @universal_fitness_hirapur &nearr;</a>
+            <a href="booking.html" class="btn btn-primary btn-lg">Book a Slot</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-screen photo viewer" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-bar">
+        <span class="lightbox-caption" id="lightbox-caption"></span>
+        <div class="lightbox-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="lightbox-prev">&larr; Prev</button>
+          <button type="button" class="btn btn-outline btn-sm" id="lightbox-next">Next &rarr;</button>
+          <button type="button" class="btn btn-primary btn-sm" id="lightbox-close">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Multi-Page Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-title">UNIVERSAL FITNESS &amp; SPORT ARENA</div>
+        <p>Guru Gobind Singh Marg, Nandanvan Rd, Jarway Alias Hirapur, Raipur, Chhattisgarh 492099</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="sports.html">Sports &amp; Turf</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Book a Slot</a>
+        <a href="contact.html">Location &amp; Contact</a>
+        <a href="tel:+916269673000">062696 73000</a>
+        <a href="https://www.instagram.com/universal_fitness_hirapur/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Universal Fitness &amp; Sport Arena, Hirapur, Raipur.</p>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/916269673000?text=Hi%20Universal%20Fitness%20%26%20Sport%20Arena%2C%20I%27d%20like%20to%20inquire%20about%20booking%20a%20turf%20slot."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Chat on WhatsApp for booking"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
