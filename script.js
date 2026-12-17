@@ -373,6 +373,9 @@
     const name = nameInput && nameInput.value.trim()
       ? nameInput.value.trim()
       : "";
+    const contactMethod = contactMethodSelect && contactMethodSelect.value
+      ? contactMethodSelect.value
+      : "WhatsApp";
 
     const lines = [
       "Hi Universal Fitness & Sport Arena (Hirapur, Raipur)!",
@@ -386,6 +389,7 @@
       lines.push(`Name: ${name}`);
     }
 
+    lines.push(`Contact method: ${contactMethod}`);
     lines.push("Please share slot availability and pricing details. Thank you!");
     return lines.join("\n");
   }
