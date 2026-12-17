@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://universal-fitness-arena-1nbgzm.freebuff.site/sitemap.xml
