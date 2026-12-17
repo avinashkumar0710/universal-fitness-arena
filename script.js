@@ -88,9 +88,15 @@
     return "₹" + Math.round(value).toLocaleString("en-IN");
   }
 
-  function openWhatsApp(message) {
+  const DEFAULT_WHATSAPP_MESSAGE = `Hi Universal Fitness & Sport Arena (Hirapur, Raipur)! I would like to inquire about your 24/7 turf and sports facilities. Please share details about available slots, pricing, and membership options. Thank you!`;
+
+function openWhatsApp(message) {
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank", "noopener,noreferrer");
+  }
+
+  function sendPredefinedWhatsApp() {
+    openWhatsApp(DEFAULT_WHATSAPP_MESSAGE);
   }
 
   // ------------------------------------------------------------------------
